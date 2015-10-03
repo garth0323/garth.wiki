@@ -76,6 +76,9 @@ Normal forms::
  .. No two tuples (rows) in a relation can be identical.
  .. The order of the tuples (rows) is insignificant.
  . Second Normal Form
+ * A relation is in second normal form if it is free from partial-key dependencies
+ * Relations that have a single attribute for a key are automatically in 2NF.
+ * This is one reason why we often use artificial identifiers (non-composite keys) as keys.
 primary key:: 
 primary key types::
  (composite, business, synthetic)
