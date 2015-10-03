@@ -61,9 +61,21 @@ Rule 12: The nonsubversion rule::
 
 If a relational system has a low-level (single-record-at-a-time) language, that low level cannot be used to subvert or bypass the integrity rules and constraints expressed in the higher level relational language (multiple-records-at-a-time).
 
-== Important Terms
-normalization::
-normal forms::
+== Key Concepts
+Normalization::
+
+Reducing redundancy in relational databases, achieved by organizing columns and tables making them smaller without losing information.
+
+Normal forms::
+ . First Normal Form
+ * A relation is in first normal form if it meets the definition of a relation:
+ .. Each attribute (column) value must be a single value only.
+ .. All values for a given attribute (column ) must be of the same type.
+ .. Each attribute (column) name must be unique.
+ .. The order of attributes (columns) is insignificant
+ .. No two tuples (rows) in a relation can be identical.
+ .. The order of the tuples (rows) is insignificant.
+ . Second Normal Form
 primary key:: 
 primary key types::
  (composite, business, synthetic)
