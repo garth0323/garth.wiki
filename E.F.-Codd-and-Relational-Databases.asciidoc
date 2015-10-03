@@ -1,5 +1,5 @@
 
-= Codd's 12 Rules
+== Codd's 12 Rules
 
 Rule 0: The Foundation rule::
 
@@ -55,8 +55,20 @@ Rule 11: Distribution independence::
 
 A relational DBMS has distribution independence.
 
+The end-user must not be able to see that the data is distributed over various locations. Users should always get the impression that the data is located at one site only. This rule has been regarded as the foundation of distributed database systems.
+
 Rule 12: The nonsubversion rule::
 
 If a relational system has a low-level (single-record-at-a-time) language, that low level cannot be used to subvert or bypass the integrity rules and constraints expressed in the higher level relational language (multiple-records-at-a-time).
 
-normalization, normal forms, primary key, primary key types (composite, business, synthetic), store procedures, triggers. Commits, 2PC (2 phase commits).
+== Important Terms
+normalization::
+normal forms::
+primary key:: 
+primary key types::
+ (composite, business, synthetic)
+store procedures::
+triggers:: 
+Commits:: 
+2PC::
+ (2 phase commits).
