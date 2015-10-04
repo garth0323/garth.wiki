@@ -103,6 +103,10 @@ It is a set of columns that you define that determine what makes the data in you
 
 Primary Key Types::
  (composite, business, synthetic)
+ . composite - When you define more than one column as your primary key on a table http://weblogs.sqlteam.com/jeffs/archive/2007/08/23/composite_primary_keys.aspx[full explanation and example]
+ . business -  aka natural key is a key that is formed of attributes that already exist in the real world
+ . synthetic - or surrogate key is a system generated primary key, i.e. a GUID.
+
 store procedures::
 triggers:: 
 Commits:: 
