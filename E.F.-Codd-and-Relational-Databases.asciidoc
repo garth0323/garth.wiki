@@ -79,6 +79,17 @@ Normal forms::
  * A relation is in second normal form if it is free from partial-key dependencies
  * Relations that have a single attribute for a key are automatically in 2NF.
  * This is one reason why we often use artificial identifiers (non-composite keys) as keys.
+ . Third Normal Form
+ * A relation is in third normal form (3NF) if it is in second normal form 
+ * and it contains no transitive dependencies. https://en.wikipedia.org/wiki/Transitive_dependency[definition]
+ . Boyc-Codd Normal Form (BCNF)
+ * every determinant is a candidate key.
+ * Recall that not all determinants are keys.
+ * Those determinants that are keys we initially call candidate keys.
+ * Eventually, we select a single candidate key to be the key for the relation.
+ . Fourth Normal Form
+ * A relation is in fourth normal form if it is in BCNF and it contains no multivalued dependencies.
+ * Multivalued Dependency: A type of functional dependency where the determinant can determine more than one value.
 primary key:: 
 primary key types::
  (composite, business, synthetic)
