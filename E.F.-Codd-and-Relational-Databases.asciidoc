@@ -107,8 +107,11 @@ Primary Key Types::
  . business -  aka natural key is a key that is formed of attributes that already exist in the real world
  . synthetic - or surrogate key is a system generated primary key, i.e. a GUID.
 
-store procedures::
-triggers:: 
-Commits:: 
-2PC::
- (2 phase commits).
+Store Procedures::
+Executable code that is associated with, and generally stored in, the database. Stored procedures usually collect and customize common operations, like inserting a tuple into a relation, gathering statistical information about usage patterns, or encapsulating complex business logic and calculations. 
+Triggers::
+A trigger is a special kind of stored procedure that automatically executes when an event occurs in the database server. DML triggers execute when a user tries to modify data through a data manipulation language (DML) event. DML events are INSERT, UPDATE, or DELETE statements on a table or view.
+Commits::
+Committing a transaction means making permanent the changes performed by the SQL statements within the transaction
+2PC(2 phase commits)::
+a distributed algorithm that coordinates all the processes that participate in a distributed atomic transaction on whether to commit or abort (roll back) the transaction (it is a specialized type of consensus protocol). The protocol achieves its goal even in many cases of temporary system failure (involving either process, network node, communication, etc. failures), and is thus widely utilized.
